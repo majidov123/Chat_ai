@@ -21,17 +21,17 @@ The project was developed through a series of university coursework assignments,
 
 ## Tech Stack
 
-| Category | Technologies |
-|---|---|
-| Frontend | Next.js, React, TypeScript, Tailwind CSS |
-| Backend | Next.js API Routes |
-| AI Integration | Vercel AI SDK, OpenRouter |
-| AI Model | GPT-4o-mini via OpenRouter |
-| Database | PostgreSQL, Prisma ORM |
-| Data Fetching | TanStack React Query |
-| CI & Code Quality | GitHub Actions, ESLint, Prettier |
-| Deployment | Vercel deployment configuration |
-| Development | Node.js, npm, Docker |
+| Category          | Technologies                             |
+| ----------------- | ---------------------------------------- |
+| Frontend          | Next.js, React, TypeScript, Tailwind CSS |
+| Backend           | Next.js API Routes                       |
+| AI Integration    | Vercel AI SDK, OpenRouter                |
+| AI Model          | GPT-4o-mini via OpenRouter               |
+| Database          | PostgreSQL, Prisma ORM                   |
+| Data Fetching     | TanStack React Query                     |
+| CI & Code Quality | GitHub Actions, ESLint, Prettier         |
+| Deployment        | Vercel deployment configuration          |
+| Development       | Node.js, npm, Docker                     |
 
 ## Project Structure
 
